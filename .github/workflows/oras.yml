@@ -14,7 +14,7 @@ jobs:
         working-directory: failai
 
   ribu_testai:
-    run on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti ribu testa
@@ -22,7 +22,7 @@ jobs:
         working-directory: failai
 
   diegimas:
-    needs: [testai, ribu-testai]
+    needs: [testai, ribu_testai]
     runs-on: ubuntu-latest
     steps:
       - name: Diegimas
