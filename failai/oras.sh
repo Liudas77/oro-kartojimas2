@@ -8,7 +8,7 @@ fi
 
 if [[ $1 -lt 0 ]]; then
   echo "Šalta"
-elif [[ $1 -le 15 ]]; then
+elif [[ $1 -lt 15 ]]; then
   echo "Vėsu"
 else
   echo "Šilta"
