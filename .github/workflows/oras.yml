@@ -22,7 +22,7 @@ jobs:
         working-directory: failai
 
   diegimas:
-    needs: [testai, ribu-testai]
+    needs: [testai, ribu_testai]
     runs-on: ubuntu-latest
     steps:
       - name: Diegimas
