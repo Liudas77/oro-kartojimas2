@@ -14,7 +14,7 @@ jobs:
         working-directory: failai
 
   ribu_testai:
-    run on: ubuntu_latest
+    runs-on: ubuntu_latest
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti ribu testa
